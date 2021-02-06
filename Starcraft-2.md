@@ -6,22 +6,52 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 ---
 
-#### `profile = ({ region: 1 | 2 | 3; realm?: 1 | 2; profile?: number })`
+#### `profile`
+```
+({ region: 1 | 2 | 3; realm?: 1 | 2; profile?: number })
+```
 
-#### `metadata = ({ region: 1 | 2 | 3; realm: 1 | 2; profile: number })`
+#### `metadata`
+```
+({ region: 1 | 2 | 3; realm: 1 | 2; profile: number })
+```
 
-#### `profileLadder = ({ region: 1 | 2 | 3; realm: 1 | 2; profile: number; id?: number })`
+#### `profileLadder`
+```
+({ region: 1 | 2 | 3; realm: 1 | 2; profile: number; id?: number })
+```
 
-#### `ladder = ({ region: 1 | 2 | 3; resource: 'grandmaster' | 'season' })`
+#### `ladder`
+```
+({ region: 1 | 2 | 3; resource: 'grandmaster' | 'season' })
+```
 
-#### `account = ({ id: number })`
+#### `account`
+```
+({ id: number })
+```
 
-#### `legacyProfile = ({ region: 1 | 2 | 3; realm: 1 | 2; profile: number; resource?: 'ladders' | 'matches' })`
+#### `legacyProfile`
+```
+({ region: 1 | 2 | 3; realm: 1 | 2; profile: number; resource?: 'ladders' | 'matches' })
+```
 
-#### `legacyLadder = ({ region: 1 | 2 | 3; ladder: number })`
+#### `legacyLadder`
+```
+({ region: 1 | 2 | 3; ladder: number })
+```
 
-#### `legacyAchievements = ({ region: 1 | 2 | 3 })`
+#### `legacyAchievements`
+```
+({ region: 1 | 2 | 3 })
+```
 
-#### `legacyRewards = ({ region: 1 | 2 | 3 })`
+#### `legacyRewards`
+```
+({ region: 1 | 2 | 3 })
+```
 
-#### `league = ({ season: number; queue: number; teamType: 0 | 1; league: 0 | 1 | 2 | 3 | 4 | 5 | 6 })`
+#### `league`
+```
+({ season: number; queue: number; teamType: 0 | 1; league: 0 | 1 | 2 | 3 | 4 | 5 | 6 })
+```
