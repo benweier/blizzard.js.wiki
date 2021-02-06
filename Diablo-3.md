@@ -16,7 +16,7 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `characterClass = ({ id: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' })`
 
-#### `characterSkill = ({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' skill: string })`
+#### `characterSkill = ({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard'; skill: string })`
 
 #### `item = ({ id: string })`
 
