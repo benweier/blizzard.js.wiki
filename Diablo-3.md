@@ -6,24 +6,57 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 ---
 
-#### `act = ({ id?: number })`
+#### `act`
+```
+({ id?: number })
+```
 
-#### `artisan = ({ id: 'blacksmith' | 'jeweler' | 'mystic' })`
+#### `artisan`
+```
+({ id: 'blacksmith' | 'jeweler' | 'mystic' })
+```
 
-#### `recipe = ({ artisan: string; recipe: string })`
+#### `recipe`
+```
+({ artisan: string; recipe: string })
+```
 
-#### `follower = ({ id: 'templar' | 'scoundrel' | 'enchantress' })`
+#### `follower`
+```
+({ id: 'templar' | 'scoundrel' | 'enchantress' })
+```
 
-#### `characterClass = ({ id: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' })`
+#### `characterClass`
+```
+({ id: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' })
+```
 
-#### `characterSkill = ({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard'; skill: string })`
+#### `characterSkill`
+```
+({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard'; skill: string })
+```
 
-#### `item = ({ id: string })`
+#### `item`
+```
+({ id: string })
+```
 
-#### `itemType = ({ id?: string })`
+#### `itemType`
+```
+({ id?: string })
+```
 
-#### `accountProfile = ({ account: string; hero?: string; resource?: 'items' | 'follower-items' })`
+#### `accountProfile`
+```
+({ account: string; hero?: string; resource?: 'items' | 'follower-items' })
+```
 
-#### `season = ({ id?: number; leaderboard?: number })`
+#### `season`
+```
+({ id?: number; leaderboard?: number })
+```
 
-#### `era = ({ id?: number; leaderboard?: number })`
+#### `era`
+```
+({ id?: number; leaderboard?: number })
+```
