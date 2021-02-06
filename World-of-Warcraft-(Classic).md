@@ -6,34 +6,82 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 ---
 
-#### `connectedRealm = ({ id?: number })`
+#### `connectedRealm`
+```
+({ id?: number })
+```
 
-#### `connectedRealmSearch = ({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })`
+#### `connectedRealmSearch`
+```
+({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })
+```
 
-#### `creature = ({ id: number; media?: boolean })`
+#### `creature`
+```
+({ id: number; media?: boolean })
+```
 
-#### `creatureFamily = ({ id?: number; media?: boolean })`
+#### `creatureFamily`
+```
+({ id?: number; media?: boolean })
+```
 
-#### `creatureType = ({ id?: number })`
+#### `creatureType`
+```
+({ id?: number })
+```
 
-#### `guildCrest = ({ resource: 'border' | 'emblem'; id: number })`
+#### `guildCrest`
+```
+({ resource: 'border' | 'emblem'; id: number })
+```
 
-#### `item = ({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })`
+#### `item`
+```
+({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
+```
 
-#### `itemSearch = ({ name: string; locale: Locales, orderby?: string | string[]; page?: number })`
+#### `itemSearch`
+```
+({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+```
 
-#### `mediaSearch = ({ tag: string; orderby?: string | string[]; page?: number })`
+#### `mediaSearch`
+```
+({ tag: string; orderby?: string | string[]; page?: number })
+```
 
-#### `playableClass = ({ id?: number; media?: boolean; pvpTalents?: boolean })`
+#### `playableClass`
+```
+({ id?: number; media?: boolean; pvpTalents?: boolean })
+```
 
-#### `playableRace = ({ id?: number })`
+#### `playableRace`
+```
+({ id?: number })
+```
 
-#### `powerType = ({ id?: number })`
+#### `powerType`
+```
+({ id?: number })
+```
 
-#### `realm = ({ slug?: string })`
+#### `realm`
+```
+({ slug?: string })
+```
 
-#### `realmSearch = ({ timezone?: string; orderby?: string | string[]; page?: number })`
+#### `realmSearch`
+```
+({ timezone?: string; orderby?: string | string[]; page?: number })
+```
 
-#### `region = ({ id?: number })`
+#### `region`
+```
+({ id?: number })
+```
 
-#### `token = ()`
+#### `token`
+```
+()
+```
