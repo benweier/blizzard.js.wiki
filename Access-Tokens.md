@@ -9,7 +9,7 @@ In most cases you shouldn't need to handle the application token yourself. Insta
 If a token value is provided, the client will validate and refresh only if it's expired/invalid. Passing an optional callback function as the 2nd argument to `createInstance` will return the token object when it is refreshed, allowing you to listen for changes if you are managing the token state manually.
 
 ```js
-const wow = await createInstance(
+const wowClient = await wow.createInstance(
   {
     key: BLIZZARD_CLIENT_ID,
     secret: BLIZZARD_CLIENT_SECRET,
@@ -27,7 +27,7 @@ const wow = await createInstance(
 To completely disable validating/refreshing the application token, pass `false` to the 2nd argument. By opting out of the default application token handling, it is your responsibility to manage application tokens as required with the available methods.
 
 ```js
-const wow = await createInstance(
+const wowClient = await wow.createInstance(
   {
     key: BLIZZARD_CLIENT_ID,
     secret: BLIZZARD_CLIENT_SECRET,
@@ -39,7 +39,7 @@ const wow = await createInstance(
 **Validate**
 
 ```js
-const validateTokenRequest = await wow.validateApplicationToken({
+const validateTokenRequest = await wowClient.validateApplicationToken({
   token: 'string',
 })
 
@@ -59,13 +59,13 @@ const validateTokenRequest = await wow.validateApplicationToken({
 **Automatic Get & Set**
 
 ```js
-await wow.refreshApplicationToken()
+await wowClient.refreshApplicationToken()
 ```
 
 **Manual Get & Set**
 
 ```js
-const getTokenRequest = await wow.getApplicationToken()
+const getTokenRequest = await wowClient.getApplicationToken()
 
 // getTokenRequest.data =>
 // {
@@ -74,5 +74,5 @@ const getTokenRequest = await wow.getApplicationToken()
 //   expires_in: number (in seconds),
 // }
 
-wow.setApplicationToken(getTokenRequest.data.access_token)
+wowClient.setApplicationToken(getTokenRequest.data.access_token)
 ```
