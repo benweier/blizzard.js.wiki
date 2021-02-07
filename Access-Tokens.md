@@ -1,8 +1,8 @@
-### _User_ Tokens
+### _User_ Access Tokens
 
 **Certain protected profile requests for World of Warcraft require a _user_ `token`** provisioned by the OAuth 2.0 [Authorization Code Flow](https://develop.battle.net/documentation/guides/using-oauth/authorization-code-flow). This is _outside the scope of `blizzard.js`_ and a OAuth library like [passport](https://github.com/jaredhanson/passport) with the [battle.net strategy](https://github.com/Blizzard/passport-bnet) is highly recommended.
 
-### _Application_ Tokens
+### _Application_ Access Tokens
 
 In most cases you shouldn't need to handle the application token yourself. Instantiating a game client with `createInstance` will fetch a token if the initial value is undefined, and refresh the token when it expires (typically valid for 24hrs).
 
