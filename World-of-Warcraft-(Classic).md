@@ -8,82 +8,87 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 ---
 
+#### `auctionHouse`
+```
+wow.auctionHouse({ realm: number; auctionHouse?: number })
+```
+
 #### `connectedRealm`
 ```
-({ id?: number })
+wow.connectedRealm({ id?: number })
 ```
 
 #### `connectedRealmSearch`
 ```
-({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })
+wow.connectedRealmSearch({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `creature`
 ```
-({ id: number; media?: boolean })
+wow.creature({ id: number; media?: boolean })
 ```
 
 #### `creatureFamily`
 ```
-({ id?: number; media?: boolean })
+wow.creatureFamily({ id?: number; media?: boolean })
 ```
 
 #### `creatureType`
 ```
-({ id?: number })
+wow.creatureType({ id?: number })
 ```
 
 #### `guildCrest`
 ```
-({ resource: 'border' | 'emblem'; id: number })
+wow.guildCrest({ resource: 'border' | 'emblem'; id: number })
 ```
 
 #### `item`
 ```
-({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
+wow.item({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
 ```
 
 #### `itemSearch`
 ```
-({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+wow.itemSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
 #### `mediaSearch`
 ```
-({ tag: string; orderby?: string | string[]; page?: number })
+wow.mediaSearch({ tag: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `playableClass`
 ```
-({ id?: number; media?: boolean; pvpTalents?: boolean })
+wow.playableClass({ id?: number; media?: boolean; pvpTalents?: boolean })
 ```
 
 #### `playableRace`
 ```
-({ id?: number })
+wow.playableRace({ id?: number })
 ```
 
 #### `powerType`
 ```
-({ id?: number })
+wow.powerType({ id?: number })
 ```
 
 #### `realm`
 ```
-({ slug?: string })
+wow.realm({ slug?: string })
 ```
 
 #### `realmSearch`
 ```
-({ timezone?: string; orderby?: string | string[]; page?: number })
+wow.realmSearch({ timezone?: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `region`
 ```
-({ id?: number })
+wow.region({ id?: number })
 ```
 
 #### `token`
 ```
-()
+wow.token()
 ```

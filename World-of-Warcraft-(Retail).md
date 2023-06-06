@@ -10,335 +10,335 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `accountProfile`
 ```
-()
+wow.accountProfile()
 ```
 
 #### `accountCharacterProfile`
 ```
-({ realm: number; character: number })
+wow.accountCharacterProfile({ realm: number; character: number })
 ```
 
 #### `accountCollections`
 ```
-({ resource?: 'mounts' | 'pets' })
+wow.accountCollections({ resource?: 'mounts' | 'pets' })
 ```
 
 #### `characterAchievements`
 ```
-({ realm: string; name: string; stats?: boolean })
+wow.characterAchievements({ realm: string; name: string; stats?: boolean })
 ```
 
 #### `characterAppearance`
 ```
-({ realm: string; name: string })
+wow.characterAppearance({ realm: string; name: string })
 ```
 
 #### `characterCollections`
 ```
-({ realm: string; name: string; resource?: 'mounts' | 'pets' })
+wow.characterCollections({ realm: string; name: string; resource?: 'mounts' | 'pets' })
 ```
 
 #### `characterEncounters`
 ```
-({ realm: string; name: string; resource?: 'dungeons' | 'raids' })
+wow.characterEncounters({ realm: string; name: string; resource?: 'dungeons' | 'raids' })
 ```
 
 #### `characterEquipment`
 ```
-({ realm: string; name: string })
+wow.characterEquipment({ realm: string; name: string })
 ```
 
 #### `characterHunterPets`
 ```
-({ realm: string; name: string })
+wow.characterHunterPets({ realm: string; name: string })
 ```
 
 #### `characterMedia`
 ```
-({ realm: string; name: string })
+wow.characterMedia({ realm: string; name: string })
 ```
 
 #### `characterMythicKeystone`
 ```
-({ realm: string; name: string; season?: number })
+wow.characterMythicKeystone({ realm: string; name: string; season?: number })
 ```
 
 #### `characterProfessions`
 ```
-({ realm: string; name: string })
+wow.characterProfessions({ realm: string; name: string })
 ```
 
 #### `characterProfile`
 ```
-({ realm: string; name: string; status?: boolean })
+wow.characterProfile({ realm: string; name: string; status?: boolean })
 ```
 
 #### `characterPVP`
 ```
-({ realm: string; name: string; bracket?: string })
+wow.characterPVP({ realm: string; name: string; bracket?: string })
 ```
 
 #### `characterQuests`
 ```
-({ realm: string; name: string; completed?: boolean })
+wow.characterQuests({ realm: string; name: string; completed?: boolean })
 ```
 
 #### `characterReputations`
 ```
-({ realm: string; name: string })
+wow.characterReputations({ realm: string; name: string })
 ```
 
 #### `characterSoulbinds`
 ```
-({ realm: string; name: string })
+wow.characterSoulbinds({ realm: string; name: string })
 ```
 
 #### `characterSpecializations`
 ```
-({ realm: string; name: string })
+wow.characterSpecializations({ realm: string; name: string })
 ```
 
 #### `characterStatistics`
 ```
-({ realm: string; name: string })
+wow.characterStatistics({ realm: string; name: string })
 ```
 
 #### `characterTitles`
 ```
-({ realm: string; name: string })
+wow.characterTitles({ realm: string; name: string })
 ```
 
 #### `guild`
 ```
-({ realm: string; name: string; resource?: 'activity' | 'achievements' | 'roster' })
+wow.guild({ realm: string; name: string; resource?: 'activity' | 'achievements' | 'roster' })
 ```
 
 #### `achievement`
 ```
-({ id?: number; media?: boolean })
+wow.achievement({ id?: number; media?: boolean })
 ```
 
 #### `achievementCategory`
 ```
-({ id?: number })
+wow.achievementCategory({ id?: number })
 ```
 
 #### `auctionHouse`
 ```
-({ id: number })
+wow.auctionHouse({ id: number })
 ```
 
 #### `azeriteEssence`
 ```
-({ id?: number; media?: boolean })
+wow.azeriteEssence({ id?: number; media?: boolean })
 ```
 
 #### `azeriteEssenceSearch`
 ```
-({ id: number; orderby?: string | string[]; page?: number })
+wow.azeriteEssenceSearch({ id: number; orderby?: string | string[]; page?: number })
 ```
 
 #### `connectedRealm`
 ```
-({ id?: number })
+wow.connectedRealm({ id?: number })
 ```
 
 #### `connectedRealmSearch`
 ```
-({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })
+wow.connectedRealmSearch({ status: 'UP' | 'DOWN'; timezone?: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `covenant`
 ```
-({ id: number; media?: boolean })
+wow.covenant({ id: number; media?: boolean })
 ```
 
 #### `soulbind`
 ```
-({ id?: number })
+wow.soulbind({ id?: number })
 ```
 
 #### `conduit`
 ```
-({ id?: number })
+wow.conduit({ id?: number })
 ```
 
 #### `creature`
 ```
-({ id: number; media?: boolean })
+wow.creature({ id: number; media?: boolean })
 ```
 
 #### `creatureFamily`
 ```
-({ id?: number; media?: boolean })
+wow.creatureFamily({ id?: number; media?: boolean })
 ```
 
 #### `creatureType`
 ```
-({ id?: number })
+wow.creatureType({ id?: number })
 ```
 
 #### `creatureSearch`
 ```
-({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+wow.creatureSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
 #### `guildCrest`
 ```
-({ resource: 'border' | 'emblem'; id: number })
+wow.guildCrest({ resource: 'border' | 'emblem'; id: number })
 ```
 
 #### `item`
 ```
-({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
+wow.item({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
 ```
 
 #### `itemSearch`
 ```
-({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+wow.itemSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
 #### `journal`
 ```
-({ resource: 'instance' | 'encounter' | 'expansion'; id?: number; media?: boolean })
+wow.journal({ resource: 'instance' | 'encounter' | 'expansion'; id?: number; media?: boolean })
 ```
 
 #### `mediaSearch`
 ```
-({ tag: string; orderby?: string | string[]; page?: number })
+wow.mediaSearch({ tag: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `modifiedCrafting`
 ```
-({ resource?: 'category' | 'reagent'; id?: number })
+wow.modifiedCrafting({ resource?: 'category' | 'reagent'; id?: number })
 ```
 
 #### `mount`
 ```
-({ id?: number })
+wow.mount({ id?: number })
 ```
 
 #### `mountSearch`
 ```
-({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+wow.mountSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
 #### `mythicKeystone`
 ```
-({ resource?: 'dungeon' | 'period' | 'season'; id?: number })
+wow.mythicKeystone({ resource?: 'dungeon' | 'period' | 'season'; id?: number })
 ```
 
 #### `mythicKeystoneAffix`
 ```
-({ id?: number; media?: boolean })
+wow.mythicKeystoneAffix({ id?: number; media?: boolean })
 ```
 
 #### `mythicKeystoneLeaderboard`
 ```
-({ realm: number; dungeon?: number; period?: number })
+wow.mythicKeystoneLeaderboard({ realm: number; dungeon?: number; period?: number })
 ```
 
 #### `mythicRaidLeaderboard`
 ```
-({ raid: string; faction: 'alliance' | 'horde' })
+wow.mythicRaidLeaderboard({ raid: string; faction: 'alliance' | 'horde' })
 ```
 
 #### `pet`
 ```
-({ id?: number; resource?: 'ability'; media?: boolean })
+wow.pet({ id?: number; resource?: 'ability'; media?: boolean })
 ```
 
 #### `playableClass`
 ```
-({ id?: number; media?: boolean; pvpTalents?: boolean })
+wow.playableClass({ id?: number; media?: boolean; pvpTalents?: boolean })
 ```
 
 #### `playableRace`
 ```
-({ id?: number })
+wow.playableRace({ id?: number })
 ```
 
 #### `playableSpecialization`
 ```
-({ id?: number; media?: boolean })
+wow.playableSpecialization({ id?: number; media?: boolean })
 ```
 
 #### `powerType`
 ```
-({ id?: number })
+wow.powerType({ id?: number })
 ```
 
 #### `profession`
 ```
-({ id?: number; media?: boolean; skillTier?: number })
+wow.profession({ id?: number; media?: boolean; skillTier?: number })
 ```
 
 #### `recipe`
 ```
-({ id: number; media?: boolean })
+wow.recipe({ id: number; media?: boolean })
 ```
 
 #### `pvpSeason`
 ```
-({ id?: number; resource?: 'leaderboard' | 'reward'; bracket?: string })
+wow.pvpSeason({ id?: number; resource?: 'leaderboard' | 'reward'; bracket?: string })
 ```
 
 #### `pvpTier`
 ```
-({ id?: number; media?: boolean })
+wow.pvpTier({ id?: number; media?: boolean })
 ```
 
 #### `quest`
 ```
-({ id?: number; resource?: 'category' | 'area' | 'type' })
+wow.quest({ id?: number; resource?: 'category' | 'area' | 'type' })
 ```
 
 #### `realm`
 ```
-({ slug?: string })
+wow.realm({ slug?: string })
 ```
 
 #### `realmSearch`
 ```
-({ timezone?: string; orderby?: string | string[]; page?: number })
+wow.realmSearch({ timezone?: string; orderby?: string | string[]; page?: number })
 ```
 
 #### `region`
 ```
-({ id?: number })
+wow.region({ id?: number })
 ```
 
 #### `reputation`
 ```
-({ resource: 'faction' | 'tier'; id?: number })
+wow.reputation({ resource: 'faction' | 'tier'; id?: number })
 ```
 
 #### `spell`
 ```
-({ id: number; media?: boolean })
+wow.spell({ id: number; media?: boolean })
 ```
 
 #### `spellSearch`
 ```
-({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
+wow.spellSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
 #### `talent`
 ```
-({ id?: number; pvp?: boolean })
+wow.talent({ id?: number; pvp?: boolean })
 ```
 
 #### `techTalent`
 ```
-({ id?: number; tree?: boolean; media?: boolean })
+wow.techTalent({ id?: number; tree?: boolean; media?: boolean })
 ```
 
 #### `title`
 ```
-({ id?: number })
+wow.title({ id?: number })
 ```
 
 #### `token`
 ```
-()
+wow.token()
 ```

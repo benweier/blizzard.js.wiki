@@ -10,55 +10,55 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `act`
 ```
-({ id?: number })
+diablo.act({ id?: number })
 ```
 
 #### `artisan`
 ```
-({ id: 'blacksmith' | 'jeweler' | 'mystic' })
+diablo.artisan({ id: 'blacksmith' | 'jeweler' | 'mystic' })
 ```
 
 #### `recipe`
 ```
-({ artisan: string; recipe: string })
+diablo.recipe({ artisan: string; recipe: string })
 ```
 
 #### `follower`
 ```
-({ id: 'templar' | 'scoundrel' | 'enchantress' })
+diablo.follower({ id: 'templar' | 'scoundrel' | 'enchantress' })
 ```
 
 #### `characterClass`
 ```
-({ id: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' })
+diablo.characterClass({ id: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard' })
 ```
 
 #### `characterSkill`
 ```
-({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard'; skill: string })
+diablo.characterSkill({ class: 'barbarian' | 'crusader' | 'demon-hunter' | 'monk' | 'necromancer' | 'witch-doctor' | 'wizard'; skill: string })
 ```
 
 #### `item`
 ```
-({ id: string })
+diablo.item({ id: string })
 ```
 
 #### `itemType`
 ```
-({ id?: string })
+diablo.itemType({ id?: string })
 ```
 
 #### `accountProfile`
 ```
-({ account: string; hero?: string; resource?: 'items' | 'follower-items' })
+diablo.accountProfile({ account: string; hero?: string; resource?: 'items' | 'follower-items' })
 ```
 
 #### `season`
 ```
-({ id?: number; leaderboard?: number })
+diablo.season({ id?: number; leaderboard?: number })
 ```
 
 #### `era`
 ```
-({ id?: number; leaderboard?: number })
+diablo.era({ id?: number; leaderboard?: number })
 ```

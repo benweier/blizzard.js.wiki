@@ -10,7 +10,7 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `cardSearch`
 ```
-{
+hs.cardSearch({
   attack?: number | number[]
   class?:
     | 'demonhunter'
@@ -39,17 +39,17 @@ Methods with optional parameters will fallback to API endpoints that best match 
   textFilter?: string
   tier?: 1 | 2 | 3 | 4 | 5 | 6 | 'hero' | Array<1 | 2 | 3 | 4 | 5 | 6 | 'hero'>
   type?: 'hero' | 'minion' | 'spell' | 'weapon'
-}
+})
 ```
 
 #### `card`
 ```
-({ id: number | string; gameMode?: 'constructed' | 'battlegrounds' | 'arena' | 'duels' })
+hs.card({ id: number | string; gameMode?: 'constructed' | 'battlegrounds' | 'arena' | 'duels' })
 ```
 
 #### `cardBacks`
 ```
-{
+hs.cardBacks({
   id?: number | string
   category?:
     | 'base'
@@ -73,10 +73,10 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `deck`
 ```
-({ code?: string; ids?: number | number[]; hero?: number })
+hs.deck({ code?: string; ids?: number | number[]; hero?: number })
 ```
 
 #### `metadata`
 ```
-({ type: 'sets' | 'setGroups' | 'types' | 'rarities' | 'classes' | 'minionTypes' | 'keywords' })
+hs.metadata({ type: 'sets' | 'setGroups' | 'types' | 'rarities' | 'classes' | 'minionTypes' | 'keywords' })
 ```
