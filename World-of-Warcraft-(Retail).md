@@ -10,17 +10,17 @@ Methods with optional parameters will fallback to API endpoints that best match 
 
 #### `accountProfile`
 ```
-wow.accountProfile()
+wow.accountProfile({ token: string })
 ```
 
 #### `accountCharacterProfile`
 ```
-wow.accountCharacterProfile({ realm: number; character: number })
+wow.accountCharacterProfile({ realm: number; character: number; token: string })
 ```
 
 #### `accountCollections`
 ```
-wow.accountCollections({ resource?: 'mounts' | 'pets' })
+wow.accountCollections({ resource?: 'decor' | 'heirlooms' | 'mounts' | 'pets' | 'toys' | 'transmogs'; token: string })
 ```
 
 #### `characterAchievements`
@@ -35,7 +35,7 @@ wow.characterAppearance({ realm: string; name: string })
 
 #### `characterCollections`
 ```
-wow.characterCollections({ realm: string; name: string; resource?: 'mounts' | 'pets' })
+wow.characterCollections({ realm: string; name: string; resource?: 'decor' | 'heirlooms' | 'mounts' | 'pets' | 'toys' | 'transmogs' })
 ```
 
 #### `characterEncounters`
@@ -46,6 +46,11 @@ wow.characterEncounters({ realm: string; name: string; resource?: 'dungeons' | '
 #### `characterEquipment`
 ```
 wow.characterEquipment({ realm: string; name: string })
+```
+
+#### `characterHouse`
+```
+wow.characterHouse({ realm: string; name: string; house: number })
 ```
 
 #### `characterHunterPets`
@@ -183,14 +188,59 @@ wow.creatureType({ id?: number })
 wow.creatureSearch({ name: string; locale: Locales, orderby?: string | string[]; page?: number })
 ```
 
+#### `decor`
+```
+wow.decor({ id?: number })
+```
+
+#### `decorSearch`
+```
+wow.decorSearch({ orderby?: string | string[]; page?: number })
+```
+
+#### `fixture`
+```
+wow.fixture({ id?: number })
+```
+
+#### `fixtureHook`
+```
+wow.fixtureHook({ id?: number })
+```
+
+#### `fixtureHookSearch`
+```
+wow.fixtureHookSearch({ orderby?: string | string[]; page?: number })
+```
+
+#### `fixtureSearch`
+```
+wow.fixtureSearch({ orderby?: string | string[]; page?: number })
+```
+
 #### `guildCrest`
 ```
 wow.guildCrest({ resource: 'border' | 'emblem'; id: number })
 ```
 
+#### `heirloom`
+```
+wow.heirloom({ id?: number })
+```
+
 #### `item`
 ```
 wow.item({ resource?: 'class' | 'set'; id?: number; sub?: number; media?: boolean })
+```
+
+#### `itemAppearance`
+```
+wow.itemAppearance({ id: number } | { resource: 'set'; id?: number } | { resource: 'slot'; id?: string })
+```
+
+#### `itemAppearanceSearch`
+```
+wow.itemAppearanceSearch({ orderby?: string | string[]; page?: number })
 ```
 
 #### `itemSearch`
@@ -201,6 +251,11 @@ wow.itemSearch({ name: string; locale: Locales, orderby?: string | string[]; pag
 #### `journal`
 ```
 wow.journal({ resource: 'instance' | 'encounter' | 'expansion'; id?: number; media?: boolean })
+```
+
+#### `journalEncounterSearch`
+```
+wow.journalEncounterSearch({ orderby?: string | string[]; page?: number })
 ```
 
 #### `mediaSearch`
@@ -241,6 +296,11 @@ wow.mythicKeystoneLeaderboard({ realm: number; dungeon?: number; period?: number
 #### `mythicRaidLeaderboard`
 ```
 wow.mythicRaidLeaderboard({ raid: string; faction: 'alliance' | 'horde' })
+```
+
+#### `neighborhoodMap`
+```
+wow.neighborhoodMap({ id?: number; neighborhood?: number })
 ```
 
 #### `pet`
@@ -310,7 +370,17 @@ wow.region({ id?: number })
 
 #### `reputation`
 ```
-wow.reputation({ resource: 'faction' | 'tier'; id?: number })
+wow.reputation({ resource: 'faction' | 'tiers'; id?: number })
+```
+
+#### `room`
+```
+wow.room({ id?: number })
+```
+
+#### `roomSearch`
+```
+wow.roomSearch({ orderby?: string | string[]; page?: number })
 ```
 
 #### `spell`
@@ -328,6 +398,11 @@ wow.spellSearch({ name: string; locale: Locales, orderby?: string | string[]; pa
 wow.talent({ id?: number; pvp?: boolean })
 ```
 
+#### `talentTree`
+```
+wow.talentTree({ id?: number; spec?: number })
+```
+
 #### `techTalent`
 ```
 wow.techTalent({ id?: number; tree?: boolean; media?: boolean })
@@ -341,4 +416,9 @@ wow.title({ id?: number })
 #### `token`
 ```
 wow.token()
+```
+
+#### `toy`
+```
+wow.toy({ id?: number })
 ```
